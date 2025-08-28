@@ -1,0 +1,125 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background: linear-gradient(135deg, #ca4747, #070707); /* degradado rojo pastel */
+  color: white;
+  text-align: center;
+  min-height: 100vh;
+}
+
+
+
+/* Todas las secciones en pantalla completa */
+#login, #menu, #canciones, #fotos, #corazon {
+  display: none; /* ocultas por defecto */
+  min-height: 100vh;
+  width: 100%;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Mostrar login por defecto */
+#login.active {
+  display: flex;
+}
+
+/* Botones */
+.btn {
+  padding: 15px;
+  margin: 10px;
+  font-size: 22px;
+  border: none;
+  border-radius: 12px;
+  background: #050505;
+  color: rgb(250, 242, 242);
+  cursor: pointer;
+  transition: 0.3s;
+  width: 80%;
+  max-width: 300px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.btn:hover {
+  background: #0a0909;
+  transform: scale(1.1) rotate(-2deg);
+}
+
+/* Botones con animación infinita */
+.animado {
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%   { transform: scale(1); }
+  50%  { transform: scale(1.15); }
+  100% { transform: scale(1); }
+}
+
+/* Galería responsive */
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+  gap: 10px;
+  width: 100%;
+  max-width: 600px;
+}
+.galeria img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px white;
+  transition: transform 0.3s;
+}
+.galeria img:hover {
+  transform: scale(1.05);
+}
+
+/* Corazón animado */
+.heart {
+  width: 100px;
+  height: 90px;
+  background: red;
+  position: relative;
+  margin: 40px auto 20px auto;
+  transform: rotate(-45deg);
+  animation: latido 1s infinite;
+}
+.heart:before,
+.heart:after {
+  content: "";
+  width: 100px;
+  height: 90px;
+  background: red;
+  border-radius: 50%;
+  position: absolute;
+}
+.heart:before {
+  top: -50px;
+  left: 0;
+}
+.heart:after {
+  left: 50px;
+  top: 0;
+}
+@keyframes latido {
+  0%, 100% { transform: scale(1) rotate(-45deg); }
+  25%, 75% { transform: scale(1.2) rotate(-45deg); }
+  50% { transform: scale(1) rotate(-45deg); }
+}
+/* Botón pequeño para volver al login */
+.volver-login {
+  margin-top: 20px;
+  font-size: 14px;
+  padding: 8px 15px;
+  background: #ffffff33;
+  border: 1px solid white;
+  width: auto;
+  max-width: none;
+}
+
+.volver-login:hover {
+  background: #ffffff55;
+  transform: scale(1.05);
+}

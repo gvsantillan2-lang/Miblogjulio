@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>❤️</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- LOGIN -->
+  <div id="login" class="active">
+    <h1 class="title">Hola chaparrito :3</h1>
+    <button id="btnEntrar" class="btn">Gustas entrar?</button>
+  </div>
+
+  <!-- MENÚ PRINCIPAL -->
+<div id="menu">
+  <h2>Picale a los botoncitos jsjsj teamo :3 </h2>
+  <div class="menu-buttons">
+    <button class="btn animado" onclick="irA('canciones')">❤️</button>
+    <button class="btn animado" onclick="irA('fotos')">☀️</button>
+    <button class="btn animado" onclick="irA('corazon')">❤️ Siempre te voy a amar</button>
+  </div>
+
+  <!-- Botón pequeño para regresar al login -->
+  <button class="btn volver-login" onclick="irA('login')">⬅ Volver al inicio</button>
+</div>
+
+
+  <!-- SECCIÓN CANCIONES -->
+  <div id="canciones">
+    <h2>Si no te lo puedo decir con mis palabras... espero que con estas canciones lo entiendas 💌</h2>
+    <div class="cancion">
+      <p>🌹 Siempre, siempre</p>
+      <audio controls>
+        <source src="SayYes.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+    <div class="cancion">
+      <p>💘 Te voy a amar chaparrito</p>
+      <audio controls>
+        <source src="Abrazame.mp3" type="audio/mpeg">
+      </audio>
+    </div>
+    <button class="btn volver" onclick="irA('menu')">⬅ Volver</button>
+  </div>
+
+  <!-- SECCIÓN FOTOS -->
+  <div id="fotos">
+    <h2>Esta personita de aquí, es el amor de mi vida 💞</h2>
+    <div class="galeria">
+      <img src="Julio1.jpg" alt="Me ">
+      <img src="Julio2.jpg" alt="gustas">
+      <img src="Julio3.jpg" alt="muchisimo">
+      <img src="Julio4.jpg" alt="mi chaparrito">
+    </div>
+    <button class="btn volver" onclick="irA('menu')">⬅ Volver</button>
+  </div>
+
+  <!-- SECCIÓN CORAZÓN -->
+  <div id="corazon">
+    <div class="heart"></div>
+    <h2>Siempre te voy a amar ❤️</h2>
+    <audio autoplay loop>
+      <source src="musica.mp3" type="audio/mpeg">
+    </audio>
+    <button class="btn volver" onclick="irA('menu')">⬅ Volver</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
